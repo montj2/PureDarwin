@@ -324,6 +324,8 @@ target_sources(libc_static PRIVATE
     stdlib/FreeBSD/system.c      # __system (system/_system aliased via __weak_reference)
     stdio/FreeBSD/remove.c       # _remove
     stdio/FreeBSD/fwrite.c       # _fwrite
+    stdio/FreeBSD/getw.c         # _getw
+    stdio/FreeBSD/putw.c         # _putw
     stdio/FreeBSD/dprintf.c      # _dprintf/_dprintf_l
     stdio/FreeBSD/vdprintf.c     # _vdprintf/_vdprintf_l (dprintf's underlying engine)
     stdlib/FreeBSD/realpath.c
@@ -553,7 +555,7 @@ set_source_files_properties(stdlib/FreeBSD/exit.c stdlib/FreeBSD/atexit.c
     db/mpool/FreeBSD/mpool.c
     stdlib/FreeBSD/random.c
     stdio/FreeBSD/tmpfile.c
-    stdio/FreeBSD/fwrite.c stdio/FreeBSD/remove.c
+    stdio/FreeBSD/fwrite.c stdio/FreeBSD/remove.c stdio/FreeBSD/putw.c
     stdio/FreeBSD/dprintf.c stdio/FreeBSD/vdprintf.c
     stdlib/FreeBSD/system.c
     stdlib/FreeBSD/tsearch.c stdlib/FreeBSD/tfind.c

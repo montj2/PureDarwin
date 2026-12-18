@@ -1801,6 +1801,8 @@ _fputwc
 _fputws
 _getwchar
 _getwc
+_getw
+_putw
 _fgetwc
 _fgetws
 _fgetwln
